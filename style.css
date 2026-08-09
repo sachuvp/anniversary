@@ -1,0 +1,600 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0c0610;
+  color: #fff;
+  font-family: Poppins, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(255, 70, 140, .18),
+      transparent 30%
+    ),
+
+    radial-gradient(
+      circle at 85% 70%,
+      rgba(170, 70, 255, .15),
+      transparent 30%
+    );
+}
+
+
+/* MUSIC BUTTON */
+
+.music-btn {
+
+  position: fixed;
+
+  top: 20px;
+  right: 20px;
+
+  z-index: 100;
+
+  padding: 12px 20px;
+
+  border-radius: 50px;
+
+  border: 1px solid rgba(255,255,255,.25);
+
+  background: rgba(255,255,255,.08);
+
+  color: white;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(15px);
+
+}
+
+
+/* HERO */
+
+.hero {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  padding: 30px;
+
+}
+
+.stars {
+
+  font-size: 25px;
+
+  letter-spacing: 10px;
+
+  margin-bottom: 25px;
+
+  opacity: .8;
+
+}
+
+.small,
+.label {
+
+  text-transform: uppercase;
+
+  letter-spacing: 4px;
+
+  font-size: 11px;
+
+  opacity: .6;
+
+}
+
+h1,
+h2,
+h3 {
+
+  font-family: "Cormorant Garamond", serif;
+
+}
+
+h1 {
+
+  font-size: clamp(65px, 12vw, 140px);
+
+  line-height: .82;
+
+  margin: 25px 0;
+
+}
+
+h1 span {
+
+  font-size: .7em;
+
+}
+
+.date {
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: #ffb4d0;
+
+}
+
+.intro {
+
+  margin-top: 20px;
+
+  max-width: 600px;
+
+  line-height: 1.8;
+
+  opacity: .7;
+
+}
+
+.open-btn {
+
+  margin-top: 35px;
+
+  padding: 15px 30px;
+
+  border-radius: 50px;
+
+  border: 1px solid rgba(255,255,255,.25);
+
+  background: rgba(255,255,255,.08);
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: .3s;
+
+}
+
+.open-btn:hover {
+
+  transform: translateY(-4px);
+
+  background: rgba(255,255,255,.15);
+
+}
+
+
+/* SECTIONS */
+
+.section {
+
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 120px 25px;
+
+}
+
+h2 {
+
+  font-size: clamp(45px, 7vw, 80px);
+
+  line-height: .95;
+
+  margin: 15px 0 45px;
+
+}
+
+
+/* LETTER */
+
+.letter {
+
+  max-width: 780px;
+
+  margin: auto;
+
+  padding: 50px;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(255,255,255,.12);
+
+  background: rgba(255,255,255,.04);
+
+  line-height: 2;
+
+  box-shadow: 0 30px 100px rgba(0,0,0,.3);
+
+}
+
+.letter p {
+
+  margin-bottom: 20px;
+
+}
+
+.special {
+
+  color: #ff9fc5;
+
+  font-size: 23px;
+
+  font-family: "Cormorant Garamond";
+
+}
+
+.signature {
+
+  color: #ffb3ce;
+
+  font-family: "Cormorant Garamond";
+
+  font-size: 28px;
+
+}
+
+
+/* GALLERY */
+
+.gallery {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+
+}
+
+.photo {
+
+  background: rgba(255,255,255,.04);
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+}
+
+.photo img {
+
+  width: 100%;
+
+  aspect-ratio: 1;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: .5s;
+
+}
+
+.photo:hover img {
+
+  transform: scale(1.07);
+
+}
+
+.photo p {
+
+  padding: 15px;
+
+  font-size: 12px;
+
+  opacity: .7;
+
+}
+
+
+/* TIMELINE */
+
+.timeline {
+
+  max-width: 800px;
+
+  margin: auto;
+
+}
+
+.timeline-item {
+
+  display: flex;
+
+  gap: 25px;
+
+  padding: 30px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,.1);
+
+}
+
+.timeline-item > span {
+
+  font-family: "Cormorant Garamond";
+
+  font-size: 35px;
+
+  color: #ff9fc1;
+
+}
+
+.timeline-item h3 {
+
+  font-size: 32px;
+
+  margin-bottom: 8px;
+
+}
+
+.timeline-item p {
+
+  opacity: .65;
+
+  line-height: 1.7;
+
+}
+
+
+/* VIDEO */
+
+.video-box {
+
+  overflow: hidden;
+
+  border-radius: 25px;
+
+  background: #000;
+
+  box-shadow: 0 30px 90px rgba(0,0,0,.4);
+
+}
+
+.video-box video {
+
+  width: 100%;
+
+  display: block;
+
+}
+
+
+/* REASONS */
+
+.reasons {
+
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 15px;
+
+}
+
+.reasons div {
+
+  padding: 28px 15px;
+
+  text-align: center;
+
+  border-radius: 18px;
+
+  border: 1px solid rgba(255,255,255,.1);
+
+  background: rgba(255,255,255,.04);
+
+}
+
+
+/* FINAL */
+
+.final {
+
+  max-width: 1000px;
+
+  margin: auto;
+
+  padding: 100px 25px 150px;
+
+  text-align: center;
+
+}
+
+.final-card {
+
+  padding: 80px 25px;
+
+  border-radius: 35px;
+
+  border: 1px solid rgba(255,255,255,.1);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,80,150,.12),
+      rgba(160,70,255,.08)
+    );
+
+}
+
+.heart {
+
+  font-size: 75px;
+
+  animation: heartbeat 1.2s infinite;
+
+}
+
+.final-text {
+
+  font-family: "Cormorant Garamond";
+
+  font-size: 32px;
+
+  line-height: 1.2;
+
+  margin-bottom: 35px;
+
+}
+
+.final-card h3 {
+
+  font-size: 35px;
+
+  color: #ffb3ce;
+
+}
+
+.forever {
+
+  margin-top: 20px;
+
+  opacity: .6;
+
+}
+
+
+/* FOOTER */
+
+footer {
+
+  text-align: center;
+
+  padding: 30px;
+
+  font-size: 11px;
+
+  opacity: .4;
+
+}
+
+
+/* ANIMATIONS */
+
+.reveal {
+
+  opacity: 0;
+
+  transform: translateY(35px);
+
+  transition: 1s ease;
+
+}
+
+.reveal.visible {
+
+  opacity: 1;
+
+  transform: translateY(0);
+
+}
+
+.floating-heart {
+
+  position: fixed;
+
+  bottom: -40px;
+
+  pointer-events: none;
+
+  z-index: 50;
+
+  animation: floatUp linear forwards;
+
+}
+
+@keyframes heartbeat {
+
+  50% {
+
+    transform: scale(1.18);
+
+  }
+
+}
+
+@keyframes floatUp {
+
+  to {
+
+    transform:
+      translateY(-110vh)
+      rotate(30deg);
+
+    opacity: 0;
+
+  }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:700px) {
+
+  .section {
+
+    padding: 80px 18px;
+
+  }
+
+  .gallery {
+
+    grid-template-columns: repeat(2,1fr);
+
+  }
+
+  .reasons {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .letter {
+
+    padding: 30px;
+
+  }
+
+}
+
+@media(max-width:450px) {
+
+  .gallery {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  h1 {
+
+    font-size: 65px;
+
+  }
+
+}
